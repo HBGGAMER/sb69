@@ -1,0 +1,138 @@
+import { Product, Coupon, Category } from '@/types';
+
+export const defaultCategories: Category[] = [
+  { id: 'new-arrivals', name: 'New Arrivals', slug: 'new-arrivals' },
+  { id: 'bestsellers', name: 'Bestsellers', slug: 'bestsellers' },
+  { id: 'discounted', name: 'Discounted', slug: 'discounted' },
+  { id: 'general', name: 'General', slug: 'general' },
+];
+
+export const sampleProducts: Product[] = [
+  {
+    id: '1',
+    name: 'Silk Blush Maxi Dress',
+    price: 89.99,
+    originalPrice: 129.99,
+    description: 'An elegant silk maxi dress in a gorgeous blush tone. Perfect for evening occasions and special events. Features a flattering A-line silhouette with delicate draping.',
+    images: [
+      'https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600',
+      'https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=600',
+      'https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=600',
+    ],
+    sizes: ['XS', 'S', 'M', 'L', 'XL'],
+    colors: ['Blush', 'Lavender', 'Ivory'],
+    stock: 15,
+    category: 'bestsellers',
+    featured: true,
+  },
+  {
+    id: '2',
+    name: 'Velvet Evening Clutch',
+    price: 45.99,
+    description: 'Luxurious velvet clutch with gold-tone hardware. The perfect accessory to complement any evening outfit.',
+    images: [
+      'https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600',
+      'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600',
+    ],
+    sizes: ['One Size'],
+    colors: ['Purple', 'Black', 'Rose'],
+    stock: 30,
+    category: 'new-arrivals',
+    featured: true,
+  },
+  {
+    id: '3',
+    name: 'Crystal Drop Earrings',
+    price: 34.99,
+    originalPrice: 49.99,
+    description: 'Stunning crystal drop earrings that catch the light beautifully. Handcrafted with premium Austrian crystals.',
+    images: [
+      'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=600',
+      'https://images.unsplash.com/photo-1630019852942-f89202989a59?w=600',
+    ],
+    sizes: ['One Size'],
+    colors: ['Crystal', 'Rose Gold', 'Silver'],
+    stock: 50,
+    category: 'discounted',
+    featured: true,
+  },
+  {
+    id: '4',
+    name: 'Cashmere Wrap Scarf',
+    price: 68.00,
+    description: 'Ultra-soft cashmere wrap scarf in a beautiful lavender shade. Perfect for layering during transitional seasons.',
+    images: [
+      'https://images.unsplash.com/photo-1601924994987-69e26d50dc64?w=600',
+      'https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?w=600',
+    ],
+    sizes: ['One Size'],
+    colors: ['Lavender', 'Blush', 'Grey'],
+    stock: 20,
+    category: 'new-arrivals',
+  },
+  {
+    id: '5',
+    name: 'Embroidered Midi Skirt',
+    price: 59.99,
+    originalPrice: 79.99,
+    description: 'A beautifully embroidered midi skirt with floral motifs. Features a comfortable elastic waist and flowing silhouette.',
+    images: [
+      'https://images.unsplash.com/photo-1583496661160-fb5886a0eeaa?w=600',
+      'https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600',
+    ],
+    sizes: ['XS', 'S', 'M', 'L'],
+    colors: ['Cream', 'Dusty Rose', 'Sage'],
+    stock: 12,
+    category: 'discounted',
+    featured: true,
+  },
+  {
+    id: '6',
+    name: 'Pearl Pendant Necklace',
+    price: 52.00,
+    description: 'Classic pearl pendant on a delicate gold chain. A timeless piece that adds elegance to any outfit.',
+    images: [
+      'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600',
+      'https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=600',
+    ],
+    sizes: ['One Size'],
+    colors: ['Gold', 'Silver', 'Rose Gold'],
+    stock: 40,
+    category: 'bestsellers',
+  },
+  {
+    id: '7',
+    name: 'Lace Trim Camisole',
+    price: 32.99,
+    description: 'Delicate lace trim camisole in soft satin. A versatile piece for layering or wearing on its own.',
+    images: [
+      'https://images.unsplash.com/photo-1564257631407-4deb1f99d992?w=600',
+      'https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=600',
+    ],
+    sizes: ['XS', 'S', 'M', 'L', 'XL'],
+    colors: ['Ivory', 'Blush', 'Black'],
+    stock: 25,
+    category: 'new-arrivals',
+  },
+  {
+    id: '8',
+    name: 'Pleated Palazzo Pants',
+    price: 74.99,
+    originalPrice: 99.99,
+    description: 'Flowing pleated palazzo pants with a high waist. Effortlessly elegant for both day and evening wear.',
+    images: [
+      'https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600',
+      'https://images.unsplash.com/photo-1509631179647-0177331693ae?w=600',
+    ],
+    sizes: ['XS', 'S', 'M', 'L'],
+    colors: ['Champagne', 'Navy', 'Blush'],
+    stock: 8,
+    category: 'discounted',
+  },
+];
+
+export const sampleCoupons: Coupon[] = [
+  { code: 'SHINE10', discountPercent: 10, active: true },
+  { code: 'WELCOME20', discountPercent: 20, active: true },
+  { code: 'VIP30', discountPercent: 30, active: false },
+];

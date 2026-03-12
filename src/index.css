@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 280 20% 98%;
+    --foreground: 280 30% 15%;
+
+    --card: 280 25% 97%;
+    --card-foreground: 280 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 280 30% 15%;
+
+    --primary: 280 45% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 320 40% 90%;
+    --secondary-foreground: 280 30% 25%;
+
+    --muted: 280 15% 93%;
+    --muted-foreground: 280 10% 45%;
+
+    --accent: 320 50% 85%;
+    --accent-foreground: 280 30% 20%;
+
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 280 20% 88%;
+    --input: 280 20% 88%;
+    --ring: 280 45% 55%;
+
+    --radius: 0.75rem;
+
+    --blush: 330 60% 88%;
+    --blush-foreground: 330 40% 25%;
+    --purple-glow: 270 60% 65%;
+    --lavender: 260 40% 92%;
+    --rose: 340 50% 80%;
+    --gold: 40 60% 60%;
+    --gold-foreground: 40 60% 15%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(280 45% 55%), hsl(320 50% 70%));
+    --gradient-hero: linear-gradient(135deg, hsl(280 35% 92%), hsl(330 60% 90%), hsl(260 40% 92%));
+    --gradient-card: linear-gradient(145deg, hsl(280 25% 97%), hsl(320 40% 95%));
+    --gradient-button: linear-gradient(135deg, hsl(280 45% 55%), hsl(320 45% 60%));
+    --gradient-button-hover: linear-gradient(135deg, hsl(280 50% 48%), hsl(320 50% 55%));
+    --shadow-glow: 0 4px 20px -4px hsl(280 45% 55% / 0.3);
+    --shadow-card: 0 4px 24px -8px hsl(280 30% 50% / 0.12);
+    --shadow-elevated: 0 12px 40px -12px hsl(280 30% 50% / 0.2);
+
+    --sidebar-background: 280 20% 97%;
+    --sidebar-foreground: 280 10% 30%;
+    --sidebar-primary: 280 45% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 280 20% 92%;
+    --sidebar-accent-foreground: 280 30% 20%;
+    --sidebar-border: 280 20% 88%;
+    --sidebar-ring: 280 45% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+  .gradient-button {
+    background: var(--gradient-button);
+    color: white;
+    transition: all 0.3s ease;
+  }
+  .gradient-button:hover {
+    background: var(--gradient-button-hover);
+    box-shadow: var(--shadow-glow);
+    transform: translateY(-1px);
+  }
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+  .hover-scale {
+    @apply transition-all duration-300;
+  }
+  .hover-scale:hover {
+    transform: scale(1.03);
+    box-shadow: var(--shadow-elevated);
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
